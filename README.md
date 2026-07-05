@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Dipsana Roy
 
-![Front-End Developer](https://img.shields.io/badge/Full--Stack%20Web%20Developer-🚀-brightgreen?style=for-the-badge)
+![Full-Stack Web Developer](https://img.shields.io/badge/Full--Stack%20Web%20Developer-🚀-brightgreen?style=for-the-badge)
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-important?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/Open%20Source-❤️-red?style=for-the-badge)
+![Open Source Contributor](https://img.shields.io/badge/Open%20Source%20Contributor-❤️-red?style=for-the-badge)
 
 **B.Tech CSE Student | Learning-First Developer**  
 
