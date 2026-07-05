@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dipsana Roy
 
-![Front-End Developer](https://img.shields.io/badge/Front--End%20Engineer-🚀-brightgreen?style=for-the-badge)
+![Front-End Developer](https://img.shields.io/badge/Full--Stack%20Web%20Developer-🚀-brightgreen?style=for-the-badge)
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-important?style=for-the-badge)
 ![Open Source](https://img.shields.io/badge/Open%20Source-❤️-red?style=for-the-badge)
 
