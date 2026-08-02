@@ -6,7 +6,7 @@
 
 **B.Tech CSE Student | Learning-First Developer**  
 
-Welcome to my **learning-focused GitHub space**! 🧠✨  
+Welcome to my **learning-focused GitHub space**!  
 This is where I document my journey from concepts to code—experimenting, practicing, and building a strong foundation in computer science.
 
 ---
