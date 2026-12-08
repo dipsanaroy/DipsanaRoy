@@ -1,60 +1,76 @@
-# Dipsana Roy
+# Hi there, I'm Dipsana!
 
-B.Tech Graduate. Full-stack developer. Learning-first.
+B.Tech graduate. Full-stack developer. Always learning something.
 
-I have a habit: whenever I learn something new, I try to break it down and organize it. If a subject feels confusing to me, my instinct is to turn it into a guide so that the next person —or my future self— does not have to start from zero.
+I like understanding how things work. And when I learn something, I usually end up writing it down, organizing it, and trying to make sense of it in my own way.
 
-That is what this GitHub space is. It is a collection of things I am figuring out.
+Sometimes that means writing a guide. Sometimes it's a collection of exercises. And sometimes it's an application I've been wanting to build.
 
----
-
-## The Backstory
-
-If you look through my repositories, you will see everything from C programming exercises to notes on cybersecurity, operations research, and even human resources. Most of these were built during my B.Tech, often to help my peers or prepare for exams. 
-
-I enjoy building things. That might be a web application, a cross-platform tool in Java, or just a console-based C project. But I also enjoy the process of sitting down and writing out a clean, beginner-friendly explanation of how those things work. I would rather create a useful guide that someone can actually learn from than leave a repository empty.
+This GitHub profile is where I keep a lot of that work.
 
 ---
 
-## What I Am Working On Now
+## A Little About This Space
 
-Right now, I am focusing heavily on web development. 
+My repositories cover quite a few subjects. You'll find C programming exercises, cybersecurity notes, operations research, human resources, web development, and projects from different stages of my learning journey.
 
-I realized that my own study materials were fragmented. Every time I needed to revise, I was starting over. So I started building **[site-quest](https://github.com/dipsanaroy/site-quest)**.
+Most of the older repositories came from my B.Tech days. Some were created for exam preparation, some to help my peers, and others simply because I wanted to explore a subject.
 
-It is a structured, ground-up handbook for web development. It is not a random collection of snippets. It is a carefully sequenced curriculum. I am currently deep into HTML and moving toward CSS and JavaScript. It is a slow process, but a satisfying one. 
+I've always enjoyed both sides of development: building something that works and understanding why it works.
 
-I am also leaving my older repositories up, like **[learn-c-with-practice](https://github.com/DipsanaRoy/learn-c-with-practice)**. It is inactive for now, but it is a good reminder of where I started.
-
----
-
-## How I Learn
-
-1. **I type the code.** Reading it is not enough. Muscle memory matters.
-2. **I write it down.** If I cannot explain it in a Markdown file, I probably do not understand it yet.
-3. **I build projects.** Theory only sticks when you apply it to something real.
-
-> "My dad used to say, if you can explain what you have learned to others, it means you have really learned it."
-> 
-> That is why I write these notes.
+I don't want to leave either side behind.
 
 ---
 
-## Connect
+## What I'm Exploring Now
 
-- **Open Source and Learning:** [@dipsanaroy](https://github.com/dipsanaroy) *(you are here)*
-- **Projects and Portfolio:** [@dipsana](https://github.com/dipsana)
-- **Professional Profile:** [LinkedIn](https://linkedin.com/in/dipsana)
-- **Live Portfolio:** [dipsana.github.io/portfolio](https://dipsana.github.io/portfolio)
+My current focus is web development.
+
+Over time, I realized that my learning materials were scattered across different places. Revisiting a topic often meant going through the same learning process all over again.
+
+I wanted something more organized. Something I could follow from the basics, revisit whenever needed, and share with other learners.
+
+That's how **[site-quest](https://github.com/dipsanaroy/site-quest)** started.
+
+It's my attempt at building a structured, ground-up web development handbook. Rather than collecting random snippets, I'm arranging concepts in a sequence that makes sense, with explanations and practical examples along the way.
+
+I'm currently working through HTML, with CSS and JavaScript ahead.
+
+It's taking time, but I'm enjoying the process.
+
+Some of my older work is still here, too. For example, **[learn-c-with-practice](https://github.com/DipsanaRoy/learn-c-with-practice)**. It isn't actively maintained at the moment, but I like having it around. It represents an earlier part of my learning journey.
 
 ---
 
-## Let Us Learn Together
+## How I Usually Learn
 
-I am always open to collaborating on beginner-friendly projects, discussing web development concepts, or just exchanging feedback on code. 
+I don't have a complicated learning formula. A few things just seem to work well for me:
 
-Reach me at: **[dipsana@zohomail.in](mailto:dipsana@zohomail.in)**
+- **Practice:** I prefer writing the code myself rather than just reading through it.
+- **Documentation:** I write down what I learn. Explaining a concept in my own words often reveals whether I've actually understood it.
+- **Building:** I like putting concepts to use in small experiments and projects. That's where things start coming together.
+
+There's something my dad used to say:
+
+> If you can explain what you have learned to others, it means you have really learned it.
+
+That thought has stayed with me. It's probably one of the reasons I enjoy creating learning resources.
 
 ---
 
-> "This profile is my digital garden, where curiosity meets code, and learning never stops."
+## Find Me Elsewhere
+
+- **GitHub — Learning & Open Source:** [@dipsanaroy](https://github.com/dipsanaroy)
+- **GitHub — Projects & Portfolio:** [@dipsana](https://github.com/dipsana)
+- **LinkedIn:** [dipsana](https://linkedin.com/in/dipsana)
+- **Portfolio:** [dipsana.github.io/portfolio](https://dipsana.github.io/portfolio)
+
+---
+
+## Let's Connect
+
+I'm happy to collaborate on beginner-friendly projects, discuss development concepts, exchange ideas, or review each other's work.
+
+If something here interests you, feel free to reach out.
+
+**Email:** [dipsana@zohomail.in](mailto:dipsana@zohomail.in)
