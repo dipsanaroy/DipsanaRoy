@@ -1,80 +1,60 @@
-# 👋 Hi, I'm Dipsana Roy
+# Dipsana Roy
 
-![Full-Stack Web Developer](https://img.shields.io/badge/Full--Stack%20Web%20Developer-🚀-brightgreen?style=for-the-badge)
-![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-important?style=for-the-badge)
-![Open Source Contributor](https://img.shields.io/badge/Open%20Source%20Contributor-❤️-red?style=for-the-badge)
+B.Tech Graduate. Full-stack developer. Learning-first.
 
-**B.Tech CSE Student | Learning-First Developer**  
+I have a habit: whenever I learn something new, I try to break it down and organize it. If a subject feels confusing to me, my instinct is to turn it into a guide so that the next person —or my future self— does not have to start from zero.
 
-Welcome to my **learning-focused GitHub space**!  
-This is where I document my journey from concepts to code—experimenting, practicing, and building a strong foundation in computer science.
+That is what this GitHub space is. It is a collection of things I am figuring out.
 
 ---
 
-## 🧭 What You’ll Find Here
+## The Backstory
 
-- 📘 **Language Practice:** C, Java, Python, SQL, PL/SQL  
-- ⚙️ **Core Concepts:** Data Structures & Algorithms, OOP, DBMS, OS  
-- 🌐 **Web Dev Learning:** HTML5, CSS3, JavaScript (ES6+), React (in progress)  
-- 🎮 **Game Dev Aspirations:** Console-based projects, logic building  
-- 📂 **Organized Learning Paths:** Course notes, project experiments, daily code logs  
+If you look through my repositories, you will see everything from C programming exercises to notes on cybersecurity, operations research, and even human resources. Most of these were built during my B.Tech, often to help my peers or prepare for exams. 
+
+I enjoy building things. That might be a web application, a cross-platform tool in Java, or just a console-based C project. But I also enjoy the process of sitting down and writing out a clean, beginner-friendly explanation of how those things work. I would rather create a useful guide that someone can actually learn from than leave a repository empty.
 
 ---
 
-## 🔥 Current Focus
+## What I Am Working On Now
 
-- **Java + DSA** – Strengthening problem-solving foundations  
-- **Web Development** – From static pages to dynamic apps  
-- **Oracle PL/SQL & Firebase** – Backend/database skills  
-- **Open Source Contributions** – Learning through collaboration  
+Right now, I am focusing heavily on web development. 
 
----
+I realized that my own study materials were fragmented. Every time I needed to revise, I was starting over. So I started building **[site-quest](https://github.com/dipsanaroy/site-quest)**.
 
-## 📌 Featured Learning Repositories
+It is a structured, ground-up handbook for web development. It is not a random collection of snippets. It is a carefully sequenced curriculum. I am currently deep into HTML and moving toward CSS and JavaScript. It is a slow process, but a satisfying one. 
 
-| Repository | Focus | Status |
-| ---------- | ----- | ------ |
-| **[learn-c-with-practice](https://github.com/DipsanaRoy/learn-c-with-practice)** | Beginner-friendly C examples & exercises | 🟢 Active |
-| **C-DSA-Lab** | Data Structures & Algorithms in C | 🟡 In Progress |
-| **Web-Dev-Notes** | HTML/CSS/JS snippets & mini-projects | 🟡 In Progress |
-
-> 🧠 *“One line of code today is better than zero lines forever.”*
+I am also leaving my older repositories up, like **[learn-c-with-practice](https://github.com/DipsanaRoy/learn-c-with-practice)**. It is inactive for now, but it is a good reminder of where I started.
 
 ---
 
-## 🧩 How I Structure My Learning
+## How I Learn
 
-1. **Daily Practice** – Small commits, consistent progress  
-2. **Project-Based Learning** – Applying theory to real mini-projects  
-3. **Note-Taking** – Markdown notes for revision and sharing  
-4. **Code Reviews** – Learning from feedback and open-source contributions  
+1. **I type the code.** Reading it is not enough. Muscle memory matters.
+2. **I write it down.** If I cannot explain it in a Markdown file, I probably do not understand it yet.
+3. **I build projects.** Theory only sticks when you apply it to something real.
 
----
-
-## 🔗 Connect My Dots
-
-- **Projects & Portfolio:** [@dipsana](https://github.com/dipsana)  
-- **Learning & Practice:** [@DipsanaRoy](https://github.com/DipsanaRoy) *(you are here!)*  
-- **Professional Profile:** [LinkedIn](https://linkedin.com/in/dipsana)  
-- **Live Portfolio:** [dipsana.github.io/portfolio](https://dipsana.github.io/portfolio)  
+> "My dad used to say, if you can explain what you have learned to others, it means you have really learned it."
+> 
+> That is why I write these notes.
 
 ---
 
-## 📬 Let’s Learn Together
+## Connect
 
-I’m always open to:
-
-- Collaborating on beginner-friendly open-source projects  
-- Discussing CS concepts, learning strategies, or career paths  
-- Exchanging feedback on code or project ideas  
-
-📧 Reach me at: **<dipsana@zohomail.in>**
+- **Open Source and Learning:** [@dipsanaroy](https://github.com/dipsanaroy) *(you are here)*
+- **Projects and Portfolio:** [@dipsana](https://github.com/dipsana)
+- **Professional Profile:** [LinkedIn](https://linkedin.com/in/dipsana)
+- **Live Portfolio:** [dipsana.github.io/portfolio](https://dipsana.github.io/portfolio)
 
 ---
 
-> “This profile is my digital garden—where curiosity meets code, and learning never stops.” 🌱
+## Let Us Learn Together
 
-<!---
-DipsanaRoy/DipsanaRoy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am always open to collaborating on beginner-friendly projects, discussing web development concepts, or just exchanging feedback on code. 
+
+Reach me at: **[dipsana@zohomail.in](mailto:dipsana@zohomail.in)**
+
+---
+
+> "This profile is my digital garden, where curiosity meets code, and learning never stops."
