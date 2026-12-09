@@ -4,7 +4,7 @@ B.Tech graduate. Full-stack developer. Always learning something.
 
 I like understanding how things work. And when I learn something, I usually end up writing it down, organizing it, and trying to make sense of it in my own way.
 
-Sometimes that means writing a guide. Sometimes it's a collection of exercises. And sometimes it's an application I've been wanting to build.
+Sometimes that means writing a guide. Sometimes it is a collection of exercises. And sometimes it is an application I have been wanting to build.
 
 This GitHub profile is where I keep a lot of that work.
 
